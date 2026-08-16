@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multi shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <img src="lion.jpg" alt="Logo" class="logo" id="logo">
+		<div id="popup">
+		<span id="close">×</span>
+		<img src="lion.jpg" alt="Big Logo">
+	</div>
+
+    <h1>multi shop</h1>
+    <p>Makeup • Hair • Skincare and food</p>
+    <button class="btn">Chat on WhatsApp</button>
+</header>
+
+<section class="about">
+    <h1>ABOUT US</h1>
+    <p>
+        We provide premium beauty products and services with quality
+        and elegance.
+    </p>
+</section>
+
+<section class="products">
+    <h1>Featured Products</h1>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="img/lion.jpg">
+            <h3>Product One</h3>
+            <p>2000</p>
+        </div>
+
+        <div class="card">
+            <img src="img/vps.jpg">
+            <h3>Product Two</h3>
+            <p>1800</p>
+        </div>
+    </div>
+
+    <button class="btn" onclick="showcatalog"()>view full catalog</button>
+		<div id="Catalog">
+			<div class="gallery">
+				<div class="card">
+				<img src="img/shoe.jpg" alt="Shoes">
+				<h3>Shoes</h3>
+				<p>10,000 FCFA</p>
+		</div>
+
+		<div class="card">
+			<img src="img/bag.jpg" alt="Bag">
+			<h3>Bags</h3>
+			<p>15,000 FCFA</p>
+		</div>
+
+			<div class="card">
+			<img src="img/perfume.jpg" alt="Perfume">
+			<h3>Perfume</h3>
+			<p>8,000 FCFA</p>
+		</div>
+
+		<div class="card">
+			<img src="img/watch.jpg" alt="Watch">
+			<h3>Watch</h3>
+			<p>12,000 FCFA</p>
+		</div>
+
+	</div>
+
+	</section>
+
+	<section class="socials">
+
+	<h1>Follow Us</h1>
+
+	<div class="links">
+	<a href="#">WhatsApp</a>
+	<a href="#">Instagram</a>
+	<a href="#">Facebook</a>
+	<a href="#">Snapchat</a>
+	<a href="#">TikTok</a>
+	</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Contact</h2>
+
+<p>📍 Douala, Cameroon</p>
+
+<p>📞 +237 677 88 98 45</p>
+
+<p>✉️ hellobuilder@email.com</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Bella Beauty. All Rights Reserved.</p>
+
+</footer>
+<script>
+
+const logo = document.getElementById("logo");
+const popup = document.getElementById("popup");
+const close = document.getElementById("close");
+
+logo.onclick = function() {
+    popup.style.display = "flex";
+};
+
+close.onclick = function() {
+    popup.style.display = "none";
+};
+function showcatalog(){
+document.getElementById("catalog").style.display="block";
+}
+</script>
+</body>
+</html>    
